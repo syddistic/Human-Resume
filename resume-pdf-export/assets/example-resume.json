@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "paper": "letter",
+    "font": "classic",
+    "body_pt": 10.5,
+    "margin_in": 0.7,
+    "accent": "#1F3A5F",
+    "header_align": "center",
+    "target_pages": 1,
+    "language": "en"
+  },
+  "name": "Sara Malik",
+  "headline": "Performance Marketing Manager | FMCG and Fintech | MENA",
+  "contact": [
+    "Lahore, Pakistan (UTC+5)",
+    "+92 300 1234567",
+    "sara.malik@example.com",
+    "linkedin.com/in/saramalik-example"
+  ],
+  "sections": [
+    {
+      "title": "Summary",
+      "type": "text",
+      "text": "Performance marketer with 7 years across FMCG and fintech in Pakistan and the UAE. Ran paid social and search budgets up to $35K a month at 3.1x blended ROAS and built the in-house creative testing process at two companies. Open to remote roles with 4+ hours of overlap with Gulf and European time zones."
+    },
+    {
+      "title": "Experience",
+      "type": "entries",
+      "items": [
+        {
+          "title": "Performance Marketing Manager",
+          "org": "Northwind Pay",
+          "location": "Dubai, UAE (Remote)",
+          "dates": "Mar 2023 – Present",
+          "context": "Consumer payments app, 400K monthly users in the UAE and Saudi Arabia",
+          "bullets": [
+            "Cut cost per funded account from $41 to $26 in 9 months by moving 60% of spend from broad interest targeting to lookalikes built on first-deposit events",
+            "Run a $25K–35K monthly budget across Meta, Google and TikTok; report weekly to the CMO with a channel model in Looker Studio",
+            "Set up a creative testing calendar (8 new ads a week); the best 3 concepts drove half of all installs in 2025",
+            "Hired and manage 2 media buyers and 1 motion designer"
+          ],
+          "tools": "Meta Ads, Google Ads, TikTok Ads, AppsFlyer, GA4, Looker Studio"
+        },
+        {
+          "org": "Crescent Foods",
+          "location": "Lahore, Pakistan",
+          "context": "FMCG snacks brand sold in 40,000 retail outlets",
+          "roles": [
+            {
+              "title": "Digital Marketing Lead",
+              "dates": "Jan 2021 – Feb 2023",
+              "bullets": [
+                "Launched the brand's first e-commerce store; reached PKR 18M in sales in year one with paid social as the main traffic source",
+                "Ran 3 national Ramadan campaigns with agency partners; the 2022 campaign lifted brand search volume 2.4x year on year"
+              ]
+            },
+            {
+              "title": "Digital Marketing Executive",
+              "dates": "Jul 2019 – Dec 2020",
+              "bullets": [
+                "Grew Instagram from 12K to 95K followers by switching to weekly recipe Reels with food creators",
+                "Wrote and scheduled all social content in English and Urdu"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Skills",
+      "type": "lines",
+      "items": [
+        {
+          "label": "Marketing",
+          "text": "Paid social, paid search, app install campaigns, creative testing, CRO, marketing analytics"
+        },
+        {
+          "label": "Tools",
+          "text": "Meta Ads, Google Ads, TikTok Ads, GA4, AppsFlyer, HubSpot, Looker Studio, Figma, Canva"
+        },
+        {
+          "label": "Languages",
+          "text": "English (fluent), Urdu (native), Arabic (basic)"
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "type": "entries",
+      "items": [
+        {
+          "title": "MBA, Marketing",
+          "org": "Lahore School of Economics",
+          "location": "Lahore, Pakistan",
+          "dates": "2019"
+        }
+      ]
+    },
+    {
+      "title": "Certifications",
+      "type": "inline",
+      "items": [
+        "Meta Certified Media Buying Professional (2024)",
+        "Google Ads Search Certification (2025)",
+        "HubSpot Inbound Marketing (2023)"
+      ]
+    }
+  ]
+}
