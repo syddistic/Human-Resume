@@ -1,10 +1,46 @@
 # Human Resume
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Claude Skills](https://img.shields.io/badge/Claude-Skills-D97757.svg)](#install)
+[![GitHub stars](https://img.shields.io/github/stars/syddistic/Human-Resume?style=social)](https://github.com/syddistic/Human-Resume/stargazers)
+
 **Resumes that read like a person wrote them.** Claude skills for writing, tailoring and exporting resumes and CVs, for any job in any country.
 
-Two skills that take you from rough notes to a finished, print-ready resume, built on 2026 hiring research.
+Two skills that take you from rough notes to a finished, print-ready resume, built on 2026 hiring research. Free and open source.
+
+**[Install in 2 minutes](#install)** · **[See a sample resume](examples/sample-resume.pdf)** · **[Before and after](#before-and-after)**
+
+---
+
+## Before and after
+
+Most AI-written resumes sound the same, and recruiters have learned to spot them. Here is the same job written two ways.
+
+**Typical AI-written bullets**
+
+> - Spearheaded data-driven performance marketing initiatives, leveraging cutting-edge strategies to drive exponential growth and optimize ROI across multiple channels.
+> - Results-driven leader who fostered a culture of innovation and collaboration within a dynamic, fast-paced team.
+
+**Written with Human Resume**
+
+> - Cut cost per funded account from $41 to $26 in 9 months by moving 60% of spend from broad interest targeting to lookalikes built on first-deposit events.
+> - Hired and manage 2 media buyers and 1 motion designer.
+
+The second version has real numbers, plain verbs and no buzzwords. Human Resume never makes those numbers up: it asks you for them, and leaves a marked gap when you don't have one yet.
+
+### The finished file
+
+<a href="examples/sample-resume.pdf"><img src="examples/sample-resume.png" alt="Sample one-page resume made with Human Resume" width="600"></a>
+
+Download the [sample PDF](examples/sample-resume.pdf) or the [editable Word version](examples/sample-resume.docx). The person and companies in it are made up.
+
+### Five themes, or your own brand
 
 ![Five built-in themes plus a custom brand-font example](resume-pdf-export/assets/themes-preview.png)
+
+---
+
+## The two skills
 
 | Skill | What it does |
 |---|---|
@@ -29,7 +65,7 @@ Use them together (the builder hands off to the exporter automatically) or on th
 
 ### Claude apps (web, desktop, mobile)
 
-1. Download `human-resume.skill` and `resume-pdf-export.skill` from the [`dist`](dist) folder.
+1. Download [`human-resume.skill`](https://github.com/syddistic/Human-Resume/raw/main/dist/human-resume.skill) and [`resume-pdf-export.skill`](https://github.com/syddistic/Human-Resume/raw/main/dist/resume-pdf-export.skill). They're also attached to every [release](https://github.com/syddistic/Human-Resume/releases).
 2. In Claude, open **Settings**, find the **Skills** section and upload both files.
 3. Make sure code execution is turned on, since the PDF export runs a script.
 
@@ -210,6 +246,14 @@ Issues and pull requests are welcome, especially:
 - New themes.
 - Test cases: a realistic request plus what a good result must include.
 - Support for more scripts and languages.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to send one. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+## Like it?
+
+If Human Resume helped you land an interview, **star the repo** so other job seekers can find it, and share it with someone who's job hunting. Stories of what worked (and what didn't) are welcome in [Issues](https://github.com/syddistic/Human-Resume/issues).
 
 ---
 
